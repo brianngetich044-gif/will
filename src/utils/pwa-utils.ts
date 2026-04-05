@@ -83,8 +83,9 @@ class PWAManager {
             });
 
             // Handle controller change (new service worker activated)
+            // Note: Do NOT reload here — it causes blank-page reload loops on first load
             navigator.serviceWorker.addEventListener('controllerchange', () => {
-                window.location.reload();
+                console.log('[PWA] Service worker controller changed');
             });
 
             return registration;
