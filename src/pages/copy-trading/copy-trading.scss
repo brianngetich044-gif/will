@@ -1,0 +1,107 @@
+.copy-trading-page {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 2rem;
+
+    .copy-trading-header {
+        margin-bottom: 3rem;
+        border-bottom: 1px solid var(--border-color, #e5e7eb);
+        padding-bottom: 2rem;
+
+        .copy-trading-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            color: var(--text-prominent, #1a202c);
+        }
+
+        .copy-trading-subtitle {
+            font-size: 1rem;
+            color: var(--text-secondary, #718096);
+        }
+    }
+
+    .copy-trading-tabs {
+        display: flex;
+        gap: 1rem;
+        margin-bottom: 2rem;
+        border-bottom: 2px solid var(--border-color, #e5e7eb);
+
+        .tab-button {
+            padding: 1rem 1.5rem;
+            background: none;
+            border: none;
+            border-bottom: 3px solid transparent;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 500;
+            color: var(--text-secondary, #718096);
+            transition: all 0.3s ease;
+
+            &:hover {
+                color: var(--text-prominent, #1a202c);
+            }
+
+            &.tab-button--active {
+                color: var(--accent-color, #0052cc);
+                border-bottom-color: var(--accent-color, #0052cc);
+            }
+        }
+    }
+
+    .copy-trading-content {
+        min-height: 400px;
+    }
+
+    .error-banner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 1.5rem;
+        margin-bottom: 2rem;
+        background-color: #fee;
+        border: 1px solid #fcc;
+        border-radius: 8px;
+        color: #c00;
+
+        .error-message {
+            flex: 1;
+            font-weight: 500;
+        }
+
+        .error-close {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            padding: 0 0 0 1rem;
+            color: #c00;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .copy-trading-page {
+        padding: 1rem;
+
+        .copy-trading-header {
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+
+            .copy-trading-title {
+                font-size: 1.75rem;
+            }
+        }
+
+        .copy-trading-tabs {
+            flex-wrap: wrap;
+            gap: 0.5rem;
+
+            .tab-button {
+                padding: 0.75rem 1rem;
+                font-size: 0.875rem;
+            }
+        }
+    }
+}
